@@ -27,6 +27,63 @@
       body {
         font-family: "Roboto", sans-serif;
       }
+      .shadow-top {
+        box-shadow: 0 -10px 15px -3px rgba(0, 0, 0, 0.1),
+          0 -4px 6px -2px rgba(0, 0, 0, 0.05);
+      }
+      /* Responsive adjustments */
+      @media (max-width: 1024px) {
+        #mainContent section div.w-[161px] {
+          width: 28vw !important;
+          height: auto !important;
+        }
+        #mainContent section div.w-[278px] {
+          width: 60vw !important;
+          height: auto !important;
+        }
+        #mainContent section div.w-[278px] img,
+        #mainContent section div.w-[161px] img {
+          width: 80% !important;
+          height: auto !important;
+        }
+      }
+      @media (max-width: 768px) {
+        #mainContent section div.w-[161px] {
+          width: 36vw !important;
+        }
+        #mainContent section div.w-[278px] {
+          width: 70vw !important;
+        }
+        #mainContent section div.w-[278px] img,
+        #mainContent section div.w-[161px] img {
+          width: 90% !important;
+        }
+      }
+      @media (max-width: 480px) {
+        #mainContent section div.w-[161px] {
+          width: 48vw !important;
+        }
+        #mainContent section div.w-[278px] {
+          width: 80vw !important;
+        }
+        #mainContent section div.w-[278px] img,
+        #mainContent section div.w-[161px] img {
+          width: 100% !important;
+        }
+        #mainContent section.p-6,
+        #mainContent section.pl-6,
+        #mainContent section.m-6 {
+          padding-left: 1rem !important;
+          padding-right: 1rem !important;
+        }
+        #mainContent section div.absolute.top-12.left-8 {
+          left: 2% !important;
+          top: 2% !important;
+        }
+        #mainContent section div.absolute.top-12.left-8 p {
+          font-size: 2xl !important;
+        }
+      }
     </style>
   </head>
   <body>
@@ -856,7 +913,7 @@
         </section>
 
         <section
-          class="fixed bottom-0 w-full bg-white shadow-lg mx-auto"
+          class="fixed bottom-0 w-full bg-white shadow-top mx-auto"
           id="bottom"
         >
           <div class="relative flex justify-around items-end h-[156px] pb-6">
